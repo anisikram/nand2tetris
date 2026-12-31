@@ -1,5 +1,7 @@
 # Nand2Tetris : construire un ordinateur à partir de portes NAND
 
+**Français** | [English](README.en.md)
+
 Mes réalisations pour la partie matérielle de [Nand2Tetris](https://www.nand2tetris.org), le cours de Noam Nisan et Shimon Schocken associé au livre *The Elements of Computing Systems*.
 
 Le principe : partir d'une unique porte logique, NAND, et construire couche par couche un ordinateur 16 bits programmable, appelé Hack. J'ai suivi ce cours pour comprendre ce qui se passe réellement sous le code que j'écris.
